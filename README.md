@@ -25,6 +25,7 @@ A dashboard with everything a support ticket needs (PC, Windows, uptime, pending
 - **All events:** browse any log (System, Application, Security, Setup, PowerShell, Task Scheduler, Windows Update, Defender, RDP sessions, boot performance), newest first, filtered by level, period and text or event ID. Events the app knows get the plain-English line and advice next to the full message.
 - **Opens as a normal user.** Only the Security log (failed sign-ins) needs administrator rights; **Restart as administrator** in the sidebar adds it.
 - **Fast:** the whole 7-day digest takes well under a second on a typical PC, and nothing ever blocks the window.
+- **Send feedback** from the sidebar: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system, whether it runs as administrator, and its settings) is included only if you leave it ticked, and you can read it first.
 - **pxd standard:** dark pxd title bar, remembers its window, one copy at a time, installed and kept up to date by **[pxd Toolkit](https://github.com/pxdtek/pxdToolkit)**.
 
 | Problems | All events |

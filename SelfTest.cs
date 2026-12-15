@@ -45,6 +45,8 @@ internal static class SelfTest
             Reports(snap, dig);
             await Render(snap, dig);
             await Placement();
+            var feedback = Feedback.SelfTest(Dir!);
+            Check("Send feedback: window drawn, ticket sent to a stand-in desk", feedback.Ok, feedback.Detail);
             SingleInstanceCheck();
             MigrationCheck();
             UpdateCheck();
